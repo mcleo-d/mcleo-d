@@ -1,28 +1,59 @@
-## Hi, welcome. It's great to meet you! 👋🏻
-
-[![Linkedin Badge](https://img.shields.io/badge/-jamesmcleod-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jamesmcleod/)](https://www.linkedin.com/in/jamesmcleod/)
-
-I'm James McLeod 😺 I am the NatWest Group Open Source Program Lead from Brighton in the United Kingdom and love to help people on their open source journey 🕶 🐳 🦀
-
-## 🌍 Communities
-- NatWest Group Open Source Program Lead.
-- FINOS Director of Community.
-- FINOS Open Source in Finance Meetups (London and New York)
-- FINOS and Scott Logic Open Source Meetups (London, Edinburgh, Bristol and Leeds)
-- FINOS Open Source in Finance Forum (London and New York)
-- FINOS All Community Calls
-
-## 👾 Linux Foundation Projects 
-I have contributed to "The Untold Stories of Open Source" podcast 🎶📣
-- LF Podcast GitHub repo - https://github.com/linuxfoundation/lf-podcast
-- LF Podcast Docusaurus microsite - https://podcast.linuxfoundation.org
-
-## Podcasts, Articles and Presentations
-- 📖 Article: [Enabling Open Source Projects with Impactful Engineering Experience](https://www.finos.org/blog/enabling-open-source-projects-with-impactful-engineering-experience)
-- 👀 DevOps Enterprise Summit: [Enabling InnerSource at Lloyds Banking Group](https://www.youtube.com/watch?v=2iVzRXEpdjs)
-- 👀 GitHub Universe: [A Journey into Open Development at Lloyds Banking Group](https://www.youtube.com/watch?v=fk18IGJPGbU)
-- 👂🏻 Podcast: [The Journey to InnerSource with Danese Cooper & James McLeod](https://www.youtube.com/watch?v=KyN7FxoRTZA)
-
-## 🤜🏻⚡️🤛🏻 Lets connect 
-- FINOS - https://github.com/finos/community
-- LinkedIn - https://www.linkedin.com/in/jamesmcleod/
+# Hi, I'm James 👋
+ 
+I help banks share code, and I help London share JavaScript.
+ 
+I lead the Open Source Program Office at NatWest Group, working on open source strategy, platform engineering and AI governance in regulated financial services. I started as a software developer in Reading, brought InnerSource to Lloyds Banking Group, then spent 2019 to 2023 as Director of Community at FINOS. Based in London and Sussex, UK.
+ 
+## 🔭 Now
+ 
+- Lead the OSPO at NatWest Group, helping engineers consume, contribute to and lead open source, safely and at speed
+- Member of the FINOS Governing Board and the FINOS AI Governing Board
+- Co-organiser of [London.js](https://london.js.org) with Will Laing and Jordan Potts, and maintainer of [londonjs/website](https://github.com/londonjs/website). The accessibility-first site rebuild lands in January 2027
+- Agentic engineering: Claude Code agent teams working from a Mac Mini, Obsidian and a Notion board, with human review before every merge
+ 
+## 🏆 Recognition
+ 
+- [OpenUK Top 100 Open Source Influencers, 2021](https://finos.org/blog/james-mcleod-named-top-100-openuk-influencers-2021)
+ 
+## 🌳 My career as a git graph
+ 
+```mermaid
+gitGraph
+  commit id: "Bank software developer"
+  commit id: "InnerSource at Lloyds"
+  branch finos
+  checkout finos
+  commit id: "FINOS Director of Community"
+  commit id: "OpenUK Top 100, 2021"
+  commit id: "FINOS Open Source Readiness"
+  checkout main
+  merge finos id: "Lead the OSPO" tag: "2023"
+  branch london-js
+  checkout london-js
+  commit id: "Co-organise London.js"
+  commit id: "Maintain london.js.org"
+  checkout main
+  commit id: "FINOS Governing Board"
+  commit id: "FINOS AI Governing Board"
+  branch agents
+  checkout agents
+  commit id: "Claude Code agent teams"
+  commit id: "Human review before every merge"
+  checkout main
+  merge agents id: "Agentic engineering"
+  checkout london-js
+  commit id: "Site rebuild, due Jan 2027"
+```
+ 
+## 🎤 Talks and podcasts
+ 
+- [The Journey to InnerSource](https://www.youtube.com/watch?v=KyN7FxoRTZA), with Danese Cooper
+- [Wicked Good Development, Episode 21](https://www.sonatype.com/blog/wicked-good-james-mcleod-finos-and-beyond)
+- [Enabling Open Source Projects with Impactful Engineering Experience](https://www.finos.org/blog/enabling-open-source-projects-with-impactful-engineering-experience), FINOS blog
+- Unlock Her Tech with Ellie Tahmasebi, on male allyship
+- [Enabling InnerSource at Lloyds Banking Group](https://www.youtube.com/watch?v=2iVzRXEpdjs), DevOps Enterprise Summit
+- [A Journey into Open Development at Lloyds Banking Group](https://www.youtube.com/watch?v=fk18IGJPGbU), GitHub Universe
+ 
+## 🤝 Let's connect
+ 
+Want to talk open source, InnerSource or speaking at London.js? Find me on [LinkedIn](https://www.linkedin.com/in/jamesmcleod/).

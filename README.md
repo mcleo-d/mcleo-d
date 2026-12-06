@@ -33,14 +33,21 @@ gitGraph
   commit id: "OpenUK Top 100, 2021"
   commit id: "FINOS Open Source Readiness"
   checkout main
-  merge finos id: "Lead the OSPO" tag: "2023"
+  merge finos id: "FINOS years" tag: "2019 to 2023"
+  branch natwest
+  checkout natwest
+  commit id: "Lead the OSPO" tag: "2023"
+  checkout main
   branch london-js
   checkout london-js
   commit id: "Co-organise London.js"
-  commit id: "Maintain london.js.org"
-  checkout main
+  checkout natwest
   commit id: "FINOS Governing Board"
+  checkout london-js
+  commit id: "Maintain london.js.org"
+  checkout natwest
   commit id: "FINOS AI Governing Board"
+  checkout main
   branch agents
   checkout agents
   commit id: "Claude Code agent teams"
@@ -49,6 +56,8 @@ gitGraph
   merge agents id: "Agentic engineering"
   checkout london-js
   commit id: "Site rebuild, due Jan 2027"
+  checkout natwest
+  commit id: "OSPO lead, today"
 ```
  
 ## 🎤 Talks and podcasts

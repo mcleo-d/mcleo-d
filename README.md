@@ -26,7 +26,7 @@ gitGraph
   commit id: "FINOS Director of Community"
   commit id: "OpenUK Top 100, 2021"
   commit id: "FINOS Open Source Readiness"
-  checkout NatWest Group
+  checkout main
   merge finos id: "Lead the OSPO" tag: "2023"
   branch london-js
   checkout london-js

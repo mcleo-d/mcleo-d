@@ -25,6 +25,8 @@ I lead the Open Source Program Office at NatWest Group, working on open source s
  
 ```mermaid
 gitGraph
+  accTitle: James McLeod's career as a git graph
+  accDescr: Bank software developer, then InnerSource at Lloyds Banking Group. FINOS Director of Community from 2019 to 2023, including OpenUK Top 100 in 2021 and FINOS Open Source Readiness. Leading the OSPO at NatWest Group since January 2024, with seats on the FINOS Governing Board and the FINOS AI Governing Board. Co-organising London.js and maintaining london.js.org, with the site rebuild due January 2027. Running Claude Code agent teams with human review before every merge.
   commit id: "Bank software developer"
   commit id: "InnerSource at Lloyds"
   branch finos

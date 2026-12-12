@@ -68,6 +68,7 @@ gitGraph
 - [Wicked Good Development, Episode 21](https://www.sonatype.com/blog/wicked-good-james-mcleod-finos-and-beyond)
 - [Enabling Open Source Projects with Impactful Engineering Experience](https://www.finos.org/blog/enabling-open-source-projects-with-impactful-engineering-experience), FINOS blog
 - Unlock Her Tech with Ellie Tahmasebi, on male allyship
+- [Risk-First: Stars of Software #8](https://www.audible.co.uk/podcast/Risk-First-Stars-of-Software-8-James-Mcleod/B0H228F6KC) with Rob Moffat, on open source communities and hackathons
 - [Enabling InnerSource at Lloyds Banking Group](https://www.youtube.com/watch?v=2iVzRXEpdjs), DevOps Enterprise Summit
 - [A Journey into Open Development at Lloyds Banking Group](https://www.youtube.com/watch?v=fk18IGJPGbU), GitHub Universe 
  

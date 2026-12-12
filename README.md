@@ -36,7 +36,7 @@ gitGraph
   merge finos id: "FINOS years" tag: "2019 to 2023"
   branch natwest
   checkout natwest
-  commit id: "Lead the OSPO" tag: "2023"
+  commit id: "Lead the OSPO" tag: "Jan 2024"
   checkout main
   branch london-js
   checkout london-js

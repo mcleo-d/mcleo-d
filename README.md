@@ -1,4 +1,4 @@
-# Hi, I'm James 👋
+# Hi, I'm James McLeod 👋
 
 I help banks share code, and I help London share JavaScript.
 
